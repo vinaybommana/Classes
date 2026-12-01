@@ -21,3 +21,18 @@ cat requirements.txt
 ```
 flask run --port <port_number> # can be anything like 8888
 ```
+
+
+
+# todo app functionality
+
+CRUD - GET, POST, PUT and DELETE
+
+## functionality
+
+1. adding a todo
+2. updating the todo
+3. listing all todos
+4. deleting the todo
+
+save everything in json file format
